@@ -1,6 +1,6 @@
 {
-  "latest_version_android": "1.0.2",
-  "latest_version_ios": "1.0.2",
+  "latest_version_android": "1.0.3",
+  "latest_version_ios": "1.0.3",
   "update_url_android": "https://play.google.com/store/apps/details?id=com.zargaslabs.tinyparcel",
   "update_url_ios": "https://apps.apple.com/us/app/tiny-parcel/id6811361872",
   "force_update": true
